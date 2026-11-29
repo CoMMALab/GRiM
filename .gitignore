@@ -150,3 +150,6 @@ anneal_trajopt.py
 # paper development
 paper/
 
+
+*.zip
+benchmarks/results/*
